@@ -1,0 +1,147 @@
+drutility.github.io
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR Utility | Marketing Digital & Estrategia de Ventas</title>
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #0070f3;
+            --text-light: #666;
+            --bg-light: #f9f9f9;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--primary);
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 5%;
+            background: var(--bg-light);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .services {
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--primary);
+            color: #fff;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">DR <span>UTILITY</span></div>
+        <nav>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Transforma tu Estrategia Comercial</h1>
+        <p>Impulsamos las ventas y la presencia digital de tu negocio mediante Social Media Marketing y consultoría estratégica avanzada.</p>
+        <a href="#contacto" class="btn">Impulsa tu Negocio</a>
+    </section>
+
+    <section id="servicios" class="services">
+        <div class="card">
+            <h3>Social Media Marketing</h3>
+            <p>Creación de contenido estratégico y posicionamiento de marca para conectar con audiencias de alto valor.</p>
+        </div>
+        <div class="card">
+            <h3>Sales Strategy</h3>
+            <p>Optimización de procesos comerciales, optimización de presupuestos y desarrollo de dossiers de venta efectivos.</p>
+        </div>
+        <div class="card">
+            <h3>Posicionamiento Digital</h3>
+            <p>Estrategias SEO y optimización de perfiles de negocio para asegurar que tus clientes ideales te encuentren primero.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DR Utility. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
